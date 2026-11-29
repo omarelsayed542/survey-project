@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Omar Elsayed" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+    <div>
+    <div id="heading">
+      <h1 id="title">Survey Form</h1>
+      <p id="description">
+        Thank you for taking the time to answer at my questions
+      </p>
+    </div>
+    <div id="form">
+    <form id="survey-form">
+        <div id="name-div">
+      <label id="name-label">Name:</label>
+      <input id="name" type="text" placeholder="Enter your name" required />
+        </div>
+        <div id="email-div">
+      <label id="email-label">Email:</label>
+      <input id="email" type="email" placeholder="Enter your Email" required />
+      </div>
+      <div>
+      <label id="number-label">Age (required):</label>
+      <input id="number" type="number" min="1" max="60" placeholder="Age" required />
+    </div>
+    <div id="sel-element">
+        <p>choose your current role</p>
+        <select id="dropdown" name="role" required>
+            <option id="sel-role" disabled selected value>Select your role</option>
+            <option id="student">Student</option>
+            <option id="employee">Employee</option>
+            <option id="retired">Retired</option>
+        </select>
+    </div> 
+    <div id="checkbox">
+        <p>Would you recommend our survay?</p>
+        <label> Yes</label>
+        <input type="radio" name="checkbox" value="yes" required />
+        <label> No</label>
+        <input type="radio" name="checkbox" value="no"  required/>
+    </div>
+    <div id="checkboxs">
+        <p>How Do You Evaluate a Survey? (Optional) </p>
+        <div id="checkbox-likeit">
+            <label>Like it</label>
+            <input type="checkbox" value="like-it"/>
+        </div>
+        <div id="checkbox-notmuch">
+        <label>Not much</label>
+        <input type="checkbox" value="not-much"/>
+        </div>
+        <div id="checkbox-bad">
+        <label>bad</label>
+        <input type="checkbox" value="bad"/>
+        </div>
+    </div>
+    <div id="textarea">
+        <p>if you have any commnets feel free to leave it.</p>
+        <textarea name="comments" id="comments" placeholder="Enter your Commnet, Please.(Optional)" rows="20" cols="60"></textarea>
+    </div>
+    <div id="button">
+        <button id="submit" type="submit">Submit</button>
+    </div>
+    </div>
+    </form>
+    </div>
+  </body>
+</html>
